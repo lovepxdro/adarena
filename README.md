@@ -1,7 +1,5 @@
 # ADArena — Ambiente Experimental para Simulação de Ataques e Defesa Adaptativa
 
-> **Nota:** O nome do repositório ainda é 'Dual-GAM', mas a ferramenta agora possui um nome.
-
 Repositório da **Iniciação Científica desenvolvida na CESAR School**.
 
 **ADArena (Adaptive Defense Arena)** é um ambiente experimental para pesquisa em **defesa adaptativa baseada em aprendizado adversarial**. O projeto é atualmente organizado em três frentes complementares:
