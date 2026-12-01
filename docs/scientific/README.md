@@ -1,5 +1,30 @@
 # Análise científica da ADArena
 
+## Encerramento experimental — 01/12/2026
+
+**Estado:** campanha computacional concluída no escopo E0–E5, E9–E11. E6–E8 suspensos. O foco passa à redação científica, preservando os documentos e artefatos históricos.
+
+**[Síntese final e prioridades do artigo](sintese_final.md)** · **[Relatório E11](e11/e11.md)**
+
+| ID | Estado final | Relatório |
+| --- | --- | --- |
+| E0 | Concluído | [e0](e0/e0.md) |
+| E1 | E1-A/B concluídos | [e1](e1/e1.md) |
+| E2 | E2-A/B concluídos | [e2](e2/e2.md) |
+| E3 | E3-P/A concluídos; B não executado | [e3](e3/e3.md) |
+| E4 | E4-P/A concluídos; B externo não executado | [e4](e4/e4.md) |
+| E5 | E5-P/A/A2/A3/B concluídos; C não executado | [e5](e5/e5.md) |
+| E6 | Suspenso após etapa de preflight; treinamento/avaliação não executados | [e6](e6/e6.md) |
+| E7 | Suspenso; competição avançada não executada | Planejamento histórico abaixo |
+| E8 | Suspenso; deception não executado | Planejamento histórico abaixo |
+| E9 | E9-P/A0/A1 concluídos; B não executado | [e9](e9/e9.md) |
+| E10 | E10-P/A/B/C concluídos | [e10](e10/e10.md) |
+| E11 | E11-P/A/B0/B1/C concluídos (C: consolidação) | [e11](e11/e11.md) |
+
+O E11 compara arquiteturas congeladas e investiga fusão de scores; não implementa a competição Dual-GAN originalmente proposta. Não foram avaliados robustez adversarial dos híbridos ou corpus independente. Os números e a interpretação final estão nos respectivos relatórios. As seções abaixo preservam o planejamento histórico, não representam tarefas pendentes obrigatórias.
+
+---
+
 Este diretório concentra a fase da pesquisa que une **experimentação científica** e **evolução dos modelos**.
 
 A partir da v2.7, a plataforma é considerada suficientemente estável para servir como infraestrutura experimental. O foco deixa de ser expandir a ferramenta e passa a ser responder perguntas científicas, coletar métricas, analisar resultados e modificar o Attacker ou o Defender apenas quando os experimentos indicarem que isso é necessário.

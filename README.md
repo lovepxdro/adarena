@@ -12,7 +12,6 @@ Repositório da **Iniciação Científica desenvolvida na CESAR School**.
 
 DDoS é utilizado como o primeiro caso experimental. O objetivo, portanto, não é construir o melhor detector de DDoS possível, mas utilizar um cenário controlado para estudar **vulnerabilidade adversarial, adaptação, generalização e transferência entre o espaço de features e a rede**.
 
-> **Nota terminológica:** a proposta inicial do projeto descrevia dois modelos adversariais como duas GANs. A implementação atual não corresponde a uma configuração clássica de duas GANs: o componente atacante atua como um **gerador neural de perturbações adversariais**, enquanto o componente defensor é um **classificador binário**. A arquitetura é deliberadamente modular para que ambos possam ser substituídos por outras estratégias no futuro.
 
 Este README fornece uma introdução ao projeto. Para detalhes sobre **arquitetura, fluxo de execução, estrutura do repositório e uso**, consulte diretamente a [documentação da ADArena](docs/).
 
@@ -27,6 +26,7 @@ Este README fornece uma introdução ao projeto. Para detalhes sobre **arquitetu
 | v2.0 | Core modular, Registry e Protocols |
 | v2.4 | Fechamento da arquitetura: rede, observação e controle |
 | v2.7 | Plataforma completa: CLI, TUI, construtor de experimentos e reprodutibilidade |
+| v3.0 | GANs implementadas: atacante e defensora |
 
 ---
 
